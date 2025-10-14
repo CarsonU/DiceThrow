@@ -19,15 +19,5 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.rollDiceButton).setOnClickListener {
             (fragment as DieFragment).rollDie()
         }
-
-
-
-//        val button: Button = findViewById<Button>(R.id.rollDiceButton)
-
-//        val fragment: DieFragment  = getSupportFragmentManager().findFragmentById(R.id.fragmentContainerView) as DieFragment
-//
-//        button.setOnClickListener {
-//            fragment.throwDie()
-//        }
     }
 }
